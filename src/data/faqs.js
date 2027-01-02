@@ -2,7 +2,7 @@ export const faqs = [
   {
     id: 'faq-1',
     question: 'What kind of projects do you take on?',
-    answer: 'I work on landing pages, business websites, and interactive React applications. More involved backend, database, or third-party integrations are reviewed and scoped before I commit to the work.',
+    answer: 'I focus on landing pages, business websites, and interactive React applications. More involved backend, database, or third-party integrations are reviewed and scoped before I commit to the work.',
   },
   {
     id: 'faq-2',
@@ -36,17 +36,17 @@ export const faqs = [
   },
   {
     id: 'faq-8',
-    question: 'Do you build projects of your own?',
-    answer: 'Yes. I’m also developing NASIRWORLD 3D Studio and exploring AI product development. The Building Now section shares the public work and current areas of exploration.',
+    question: 'What is Synvion?',
+    answer: 'Synvion is an AI-powered learning platform I’m developing. Its vision is to connect learning, practice, feedback, memory, and progress in a more personal and adaptive learning experience. It is currently under development.',
   },
   {
     id: 'faq-9',
-    question: 'How long will my project take?',
-    answer: 'The timeline depends on the project size, complexity, and how quickly required content and feedback are available. I’ll provide an estimate after reviewing the requirements.',
+    question: 'What other independent projects are you building?',
+    answer: 'I’m also developing NASIRWORLD 3D Studio, a browser-based 3D production workspace. The Building Now section shares the current direction and status of my independent work.',
   },
   {
     id: 'faq-10',
     question: 'How can I discuss an idea with you?',
-    answer: 'Use any contact method in the Contact section. Share your main goal, the features you have in mind, and any important deadline so I can understand the request.',
+    answer: 'Use the available contact methods in the Contact section. Share your main goal, the features you have in mind, and any important deadline so I can understand the request.',
   },
 ];
