@@ -16,11 +16,11 @@ export default function Hero() {
             <Reveal>
               <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-accent-secondary/20 bg-accent-secondary/[0.06] px-3 py-1.5 text-[11px] font-semibold text-accent-secondary">
                 <Sparkles size={13} />
-                Available for selected freelance projects
+                Founder of Synvion · Available for selected freelance projects
               </div>
             </Reveal>
             <Reveal delay={70}>
-              <span className="eyebrow">Full-Stack Developer · Problem-Solver · AI Product Builder</span>
+              <span className="eyebrow">Founder of Synvion · AI Product Builder · Full-Stack Developer</span>
             </Reveal>
             <Reveal delay={140}>
               <h1 className="heading-xl text-ink-primary">
@@ -29,8 +29,9 @@ export default function Hero() {
             </Reveal>
             <Reveal delay={210}>
               <p className="body-lg mt-6 max-w-2xl">
-                I&apos;m Nasir Abubakar. I work across frontend and backend development to turn ideas into
-                responsive websites and interactive web applications — while continuously exploring useful AI-powered products.
+                I&apos;m Nasir Abubakar — a full-stack developer and AI product builder creating practical
+                web experiences and developing Synvion, an AI-powered learning platform. I bring ideas
+                to life through thoughtful engineering, continuous learning, and hands-on building.
               </p>
             </Reveal>
             <Reveal delay={280}>
