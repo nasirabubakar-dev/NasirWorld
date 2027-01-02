@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="NasirWorld">
-  <rect width="100" height="100" rx="20" fill="#070719"/>
-  <path d="M12 76 38 23 53 23 72 52 91 18 77 77 62 77 43 48 25 83Z" fill="#7C20F5"/>
+  <defs>
+    <linearGradient id="mark" x1="15" y1="15" x2="88" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A020F0"/>
+      <stop offset="1" stop-color="#6425E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#080817"/>
+  <path d="M8 75 27 24 47 24 57 47 82 14 96 14 76 75 56 75 45 50 26 75Z" fill="url(#mark)"/>
 </svg>
