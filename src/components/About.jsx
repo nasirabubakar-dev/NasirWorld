@@ -3,8 +3,8 @@ import Reveal from './Reveal.jsx';
 
 const values = [
   { icon: Code2, title: 'Think in Systems', description: 'Understand how interfaces, APIs, application logic, and data work together.' },
-  { icon: Lightbulb, title: 'Solve Useful Problems', description: 'Start with the real need, then choose a practical solution instead of adding complexity.' },
-  { icon: Rocket, title: 'Learn by Building', description: 'Turn new knowledge into working projects, review what can improve, and keep iterating.' },
+  { icon: Lightbulb, title: 'Build for Real Needs', description: 'Start with the problem, make thoughtful technical choices, and keep the experience clear for the people using it.' },
+  { icon: Rocket, title: 'Learn by Building', description: 'Turn new knowledge into working projects, test ideas, and improve through deliberate iteration.' },
 ];
 
 export default function About() {
@@ -13,23 +13,29 @@ export default function About() {
       <div className="container-narrow">
         <Reveal className="text-center">
           <span className="eyebrow">About Me</span>
-          <h2 className="heading-lg text-ink-primary">A developer focused on <span className="text-gradient">how things work</span></h2>
+          <h2 className="heading-lg text-ink-primary">A builder focused on <span className="text-gradient">useful technology</span></h2>
           <div className="section-line mt-6" />
         </Reveal>
         <div className="mx-auto mt-12 max-w-3xl">
           <Reveal delay={100}>
             <p className="body-lg text-center">
-              I&apos;m Nasir Abubakar, a full-stack developer and problem-solver in progress. My work spans
-              frontend interfaces and backend fundamentals, with a focus on connecting the pieces into useful,
-              understandable web applications.
+              I&apos;m Nasir Abubakar, Founder of Synvion, an AI product builder, and a full-stack developer
+              in progress. I work across frontend interfaces and backend fundamentals to create responsive
+              websites and interactive applications, while learning how the systems behind them fit together.
             </p>
           </Reveal>
           <Reveal delay={180}>
             <p className="body-lg mt-5 text-center">
-              I care about more than making a page look right or getting code to run. I want to understand
-              the problem, make thoughtful technical choices, and build experiences that are clear for the
-              people using them. Alongside web development, I&apos;m exploring AI product development and
-              creative browser-based tools through hands-on projects.
+              My work has two connected directions: building practical digital experiences through NasirWorld,
+              and developing product ideas of my own. Synvion is an AI-powered learning platform in development,
+              shaped around a vision of making learning more personal, interactive, and adaptive. I also explore
+              creative browser-based technology through independent engineering projects.
+            </p>
+          </Reveal>
+          <Reveal delay={240}>
+            <p className="body-lg mt-5 text-center">
+              I care about understanding the problem before choosing the tools. I value clear communication,
+              realistic scope, thoughtful implementation, and steady improvement over complexity for its own sake.
             </p>
           </Reveal>
         </div>
