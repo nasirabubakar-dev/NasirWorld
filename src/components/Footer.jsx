@@ -15,11 +15,11 @@ export default function Footer() {
               <span className="text-accent-secondary">World</span>
             </a>
             <p className="mt-3 text-sm leading-relaxed text-ink-secondary">
-              Full-stack development, practical problem-solving, and independent product experiments —
-              built one thoughtful iteration at a time.
+              A development brand showcasing practical web experiences, independent products,
+              and the engineering work behind ideas worth building.
             </p>
             <p className="mt-4 text-xs font-medium text-accent-secondary">
-              Full-Stack Developer · Problem-Solver · AI Product Builder in Progress
+              Founder of Synvion · AI Product Builder · Full-Stack Developer
             </p>
           </div>
 
