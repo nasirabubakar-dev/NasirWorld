@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" role="img" aria-labelledby="title">
+  <title id="title">NasirWorld</title>
+  <defs>
+    <linearGradient id="mark" x1="12" y1="10" x2="82" y2="66" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A020F0"/>
+      <stop offset="1" stop-color="#6425E8"/>
+    </linearGradient>
+  </defs>
+  <path d="M7 62 24 16 43 16 52 37 75 8 91 8 73 62 54 62 44 40 27 62Z" fill="url(#mark)"/>
+  <text x="111" y="51" fill="#F8FAFC" font-family="Trebuchet MS, Arial, sans-serif" font-size="39" font-style="italic" font-weight="700" letter-spacing="-2">Nasir<tspan fill="#A020F0">World</tspan></text>
+</svg>

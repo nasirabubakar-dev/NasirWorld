@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#0B1020" />
-  <path d="M18 20 L24 44 L32 28 L40 44 L46 20" stroke="#7C3AED" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-  <circle cx="32" cy="28" r="3" fill="#22D3EE" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="NasirWorld">
+  <defs>
+    <linearGradient id="mark" x1="15" y1="15" x2="88" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A020F0"/>
+      <stop offset="1" stop-color="#6425E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#080817"/>
+  <path d="M8 75 27 24 47 24 57 47 82 14 96 14 76 75 56 75 45 50 26 75Z" fill="url(#mark)"/>
 </svg>

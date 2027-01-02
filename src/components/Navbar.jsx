@@ -23,9 +23,8 @@ export default function Navbar() {
   return (
     <header className={'fixed inset-x-0 top-0 z-50 px-3 transition-all duration-300 sm:px-5 ' + (scrolled ? 'pt-2' : 'pt-3')}>
       <nav className={'mx-auto flex h-14 max-w-6xl items-center justify-between rounded-2xl border px-3 sm:px-4 transition-all duration-300 ' + (scrolled ? 'border-white/10 bg-[#070b14]/80 shadow-2xl shadow-black/20 backdrop-blur-xl' : 'border-white/[0.07] bg-[#070b14]/55 backdrop-blur-lg')} aria-label="Main navigation">
-        <a href="#hero" onClick={closeMenu} className="flex items-center gap-2 px-2 text-lg font-extrabold tracking-[-0.03em] text-ink-primary">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-accent-primary to-accent-secondary text-sm text-white shadow-lg shadow-accent-primary/20">N</span>
-          <span>Nasir<span className="text-accent-secondary">World</span></span>
+        <a href="#hero" onClick={closeMenu} className="flex items-center px-2" aria-label="NasirWorld home">
+          <img src="/nasirworld-logo.svg" alt="NasirWorld" className="h-9 w-auto" />
         </a>
 
         <ul className="hidden items-center gap-1 md:flex">
