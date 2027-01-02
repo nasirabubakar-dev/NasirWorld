@@ -1,7 +1,16 @@
-import { Box, Sparkles } from 'lucide-react';
+import { Box, BrainCircuit, Sparkles } from 'lucide-react';
 import Reveal from './Reveal.jsx';
 
 const currentWork = [
+  {
+    id: 'synvion',
+    icon: BrainCircuit,
+    status: 'In development',
+    title: 'Synvion',
+    description:
+      'An AI-powered learning platform I’m developing around a more personal and adaptive learning experience. Its product vision connects learning, practice, feedback, memory, and progress to help learners understand concepts and improve over time. Synvion is under development; this describes the direction of the product, not a claim that every planned capability is already available.',
+    focus: ['AI-powered learning', 'Personalized experiences', 'Learning workflows', 'Product development'],
+  },
   {
     id: '3d-studio',
     icon: Box,
@@ -12,13 +21,13 @@ const currentWork = [
     focus: ['Three.js', '3D scene construction', 'Character animation', 'Production workflow'],
   },
   {
-    id: 'ai-products',
+    id: 'ai-exploration',
     icon: Sparkles,
-    status: 'In progress',
-    title: 'AI Product Development',
+    status: 'Ongoing exploration',
+    title: 'Applied AI & Product Experiments',
     description:
-      'Exploring how AI can support learning, creative workflows, and useful digital tools. I’m building the underlying skills and testing ideas before sharing more about individual products.',
-    focus: ['Applied AI', 'Product thinking', 'Workflow experiments'],
+      'Alongside Synvion, I explore practical ways to use AI in software and creative workflows. These experiments help me strengthen my understanding of AI integration, product decisions, and useful real-world applications.',
+    focus: ['AI integration', 'Product thinking', 'Workflow experiments'],
   },
 ];
 
@@ -27,12 +36,12 @@ export default function BuildingNow() {
     <section id="building" className="section-pad">
       <div className="container-narrow">
         <Reveal className="text-center">
-          <span className="eyebrow">Beyond Client Projects</span>
+          <span className="eyebrow">Independent Products & Engineering</span>
           <h2 className="heading-lg text-ink-primary">What I&apos;m <span className="text-gradient">Building Now</span></h2>
           <div className="section-line mt-6" />
           <p className="body-lg mx-auto mt-5 max-w-2xl">
-            I also build and explore ideas of my own. These projects help me learn by creating complete
-            experiences, testing workflows, and solving new technical challenges.
+            Beyond client-focused web development, I build products and technical experiments that
+            help me explore new ideas, strengthen my engineering skills, and solve meaningful problems.
           </p>
         </Reveal>
         <div className="mt-12 grid gap-5 md:grid-cols-2">
