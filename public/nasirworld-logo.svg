@@ -1,8 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 64" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 100" role="img" aria-labelledby="title">
   <title id="title">NasirWorld</title>
-  <g transform="translate(2 3)">
-    <path d="M4 52 17 14 29 14 37 31 49 8 43 52 31 52 23 35 15 52Z" fill="#168BFF"/>
-    <path d="M4 52 17 14 29 14 37 31 49 8" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="nw" x1="18" y1="20" x2="82" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A020F0"/><stop offset=".52" stop-color="#7615F5"/><stop offset="1" stop-color="#343BFF"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="8" y1="28" x2="94" y2="76" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B24F5"/><stop offset=".55" stop-color="#B34AFF"/><stop offset="1" stop-color="#5224E8"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 0)">
+    <path d="M18 68 C7 78 9 89 22 89 C42 89 76 69 88 47 C98 28 91 12 76 16 C69 18 64 22 59 27" fill="none" stroke="url(#orbit)" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M18 72 34 28 48 28 65 53 73 28 88 28 72 73 58 73 42 48 34 73Z" fill="url(#nw)"/>
+    <path d="M18 72 C29 62 43 59 57 63" fill="none" stroke="url(#orbit)" stroke-width="2.4" stroke-linecap="round"/>
   </g>
-  <text x="65" y="43" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800" letter-spacing="-1.1">NASIRWORLD</text>
+  <text x="112" y="64" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="750" letter-spacing="-1.8">Nasir<tspan fill="#A020F0">World</tspan></text>
 </svg>
