@@ -37,7 +37,7 @@ export const faqs = [
   {
     id: 'faq-8',
     question: 'Do you build projects of your own?',
-    answer: 'Yes. I’m also developing NASIRWORLD 3D Studio and exploring AI product development. The Building Now section shares the public work and current areas of exploration.',
+    answer: 'Yes. I’m developing Synvion, an AI-powered learning platform, and NASIRWORLD 3D Studio, a browser-based 3D production workspace. Both are works in progress, and the Building Now section explains their current direction.',
   },
   {
     id: 'faq-9',
